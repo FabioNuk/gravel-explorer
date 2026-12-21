@@ -1,5 +1,5 @@
 # Gravel Explorer
-Web app statica, mobile-first, in italiano. Le 30 tracce sono un'istantanea del catalogo Komoot del 19 dicembre 2026.
+Web app statica, mobile-first, in italiano. 42 giri Komoot, di cui 15 da Torino città; catalogo aggiornato al 21 dicembre 2026.
 ## Pubblicazione su GitHub Pages
 Caricare i file in un nuovo repository, ramo main. Settings > Pages > Deploy from a branch > main / (root) > Save. Attendere il deploy.
 ## Utilizzo

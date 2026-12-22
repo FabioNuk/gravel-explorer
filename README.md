@@ -5,3 +5,5 @@ Caricare i file in un nuovo repository, ramo main. Settings > Pages > Deploy fro
 ## Utilizzo
 Il service worker rende consultabile il catalogo offline dopo il primo caricamento. Link Komoot e trasferimenti richiedono connettività o mappe scaricate.
 Le aggiunte e i completamenti usano localStorage e rimangono nel browser del singolo dispositivo. Non c'è sincronizzazione automatica con Google Sheets. I tempi comprendono la pedalata Komoot più il margine scelto, ma non il treno.
+
+La vista Calendario permette di programmare e spostare i giri, assegnare date ai completamenti e consultare il riepilogo mensile. Le date sono salvate localmente.

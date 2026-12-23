@@ -7,3 +7,5 @@ Il service worker rende consultabile il catalogo offline dopo il primo caricamen
 Le aggiunte e i completamenti usano localStorage e rimangono nel browser del singolo dispositivo. Non c'è sincronizzazione automatica con Google Sheets. I tempi comprendono la pedalata Komoot più il margine scelto, ma non il treno.
 
 La vista Calendario permette di programmare e spostare i giri, assegnare date ai completamenti e consultare il riepilogo mensile. Le date sono salvate localmente.
+
+Il calendario evidenzia le festività nazionali italiane del 2027 e il 24 giugno, festività patronale di Torino.

@@ -8,4 +8,4 @@ Le aggiunte e i completamenti usano localStorage e rimangono nel browser del sin
 
 La vista Calendario permette di programmare e spostare i giri, assegnare date ai completamenti e consultare il riepilogo mensile. Le date sono salvate localmente.
 
-Il calendario evidenzia le festività nazionali italiane del 2027 e il 24 giugno, festività patronale di Torino.
+Il calendario evidenzia le festività nazionali italiane del 2027 e le festività patronali di Torino (24 giugno) e Milano (7 dicembre).

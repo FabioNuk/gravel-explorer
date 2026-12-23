@@ -914,14 +914,14 @@ $('fit-map').addEventListener('click',()=>{focusRoute=null;drawMap(true)});
 $('results').addEventListener('click',e=>{let b=e.target.closest('[data-map]');if(b){switchMap(true,b.dataset.map);return}b=e.target.closest('[data-remove-gpx]');if(b&&confirm('Rimuovere la traccia GPX locale?')){delete tracks[b.dataset.removeGpx];try{localStorage.setItem(trackKey,JSON.stringify(tracks))}catch{}render()}});
 
 /* Personal calendar: route IDs and dates stay in browser storage, never in the published catalog. */
-// National public holidays 2027, plus the local patron holiday (Turin).
+// National public holidays 2027, plus local patron holidays (Turin and Milan).
 const HOLIDAYS_2027=Object.freeze({
 '2027-01-01':['Capodanno','Capodanno'],'2027-01-06':['Epifania','Epifania'],
 '2027-03-28':['Pasqua','Pasqua'],'2027-03-29':['Lunedì dell’Angelo (Pasquetta)','Pasquetta'],
 '2027-04-25':['Festa della Liberazione','Liberazione'],'2027-05-01':['Festa dei lavoratori','Lavoro'],
 '2027-06-02':['Festa della Repubblica','Repubblica'],'2027-06-24':['San Giovanni · Santo patrono di Torino (festività locale)','S. Giovanni'],
 '2027-08-15':['Ferragosto','Ferragosto'],'2027-10-04':['San Francesco d’Assisi · Festa nazionale','S. Francesco'],
-'2027-11-01':['Ognissanti','Ognissanti'],'2027-12-08':['Immacolata Concezione','Immacolata'],
+'2027-11-01':['Ognissanti','Ognissanti'],'2027-12-07':['Sant’Ambrogio · Santo patrono di Milano (festività locale)','S. Ambrogio'],'2027-12-08':['Immacolata Concezione','Immacolata'],
 '2027-12-25':['Natale','Natale'],'2027-12-26':['Santo Stefano','S. Stefano']
 });
 const CAL_KEY='gravel-explorer-calendar-v1';

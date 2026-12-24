@@ -763,5 +763,22 @@
     "access": "Partenza urbana",
     "notes": "Breve tratto impegnativo sul ponte; salite fino all’11%; verificare fondo asciutto",
     "url": "https://www.komoot.com/smarttour/36475183"
+  },
+  {
+    "id": "G46",
+    "name": "Select Ride – Collina torinese e Po",
+    "zone": "Est",
+    "start": "Torino – Bicierin",
+    "km": 54.3,
+    "gain": 569,
+    "hours": 3.4091666666666667,
+    "gravel": 39.5,
+    "cycle": 6.8,
+    "main": 2.2,
+    "difficulty": "Difficile",
+    "season": "Primavera/autunno; inverno se asciutto",
+    "access": "Partenza urbana",
+    "notes": "Salita fino al 13%, fondo misto e breve tratto fuori rete (km 44–44,3); possibile necessità di spingere. Traffico non verificato; ciclabile del Po talvolta affollata.",
+    "url": "https://www.komoot.com/tour/3376065255"
   }
 ]

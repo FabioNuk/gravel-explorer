@@ -780,5 +780,20 @@
     "access": "Partenza urbana",
     "notes": "Salita fino al 13%, fondo misto e breve tratto fuori rete (km 44–44,3); possibile necessità di spingere. Traffico non verificato; ciclabile del Po talvolta affollata.",
     "url": "https://www.komoot.com/tour/3376065255"
+  },
+  {
+    "id": "G47",
+    "name": "Anello del Po da Bengasi",
+    "zone": "Est",
+    "start": "Torino Bengasi",
+    "km": 75,
+    "gain": 792,
+    "hours": 4.833333333333333,
+    "gravel": 48.7,
+    "difficulty": "Difficile",
+    "season": "Primavera/autunno; inverno se asciutto",
+    "access": "Partenza urbana",
+    "notes": "Percorso personale su Komoot: potrebbe richiedere accesso al proprio account. Fondo misto, verificare condizioni. Valori arrotondati.",
+    "url": "https://www.komoot.com/tour/3419002733"
   }
 ]

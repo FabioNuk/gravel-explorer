@@ -1,7 +1,7 @@
-const CACHE='gravel-explorer-v19';
+const CACHE='gravel-explorer-v20';
 const APP=new URL('./index.html',self.registration.scope);
 const FRESH=new URL(APP);
-FRESH.searchParams.set('v','19');
+FRESH.searchParams.set('v','20');
 const FILES=['./manifest.webmanifest','./icon-192.png','./icon-512.png','./barlow-bold.woff','./leaflet.js'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(CACHE);

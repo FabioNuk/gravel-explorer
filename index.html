@@ -1183,5 +1183,5 @@ $('cal-today').addEventListener('click',()=>{calSelected=today();calMonth=parseD
 $('cal-days').addEventListener('click',e=>{const b=e.target.closest('[data-cal-day]');if(b){calSelected=b.dataset.calDay;renderCalendar()}});
 $('cal-holidays').addEventListener('click',e=>{const b=e.target.closest('[data-holiday-day]');if(b){calSelected=b.dataset.holidayDay;renderCalendar()}});
 zones();setTab('planned');
-if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>{reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reg.update().catch(()=>{})})}).catch(()=>{});
 </script></body></html>
